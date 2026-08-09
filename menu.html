@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Ember & Oak Steakhouse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div id="page-loader"><div class="loader-logo">Ember & Oak</div></div>
+  <div class="sample-badge">Sample Website We Create</div>
+
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Ember <span>&</span> Oak</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservations.html">Reservations</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+              <i class="bi bi-bag"></i> Cart <span class="cart-count">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <h1 data-aos="fade-up">Our Menu</h1>
+      <p class="lead opacity-75" data-aos="fade-up" data-aos-delay="100">Prime cuts · Seasonal sides · Curated wines</p>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <section class="py-4 bg-white border-bottom sticky-top" style="top: 70px; z-index: 1020;">
+    <div class="container text-center">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+      <button class="filter-btn" data-filter="steaks">Steaks</button>
+      <button class="filter-btn" data-filter="sides">Sides</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- APPETIZERS -->
+      <div class="menu-category" data-category="appetizers" data-aos="fade-up">
+        <h3><i class="bi bi-egg-fried me-2"></i>Appetizers</h3>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Bone Marrow Toast</h5>
+                <p>Roasted marrow, parsley salad, grilled sourdough</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$18</span>
+                <button class="btn-add-cart" data-id="marrow" data-name="Bone Marrow Toast" data-price="18" data-image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Beef Carpaccio</h5>
+                <p>Thinly sliced raw prime, arugula, parmesan, truffle oil</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$22</span>
+                <button class="btn-add-cart" data-id="carpaccio" data-name="Beef Carpaccio" data-price="22" data-image="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Grilled Octopus</h5>
+                <p>Charred tentacles, smoked paprika aioli, fingerling potatoes</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$24</span>
+                <button class="btn-add-cart" data-id="octopus" data-name="Grilled Octopus" data-price="24" data-image="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Wagyu Sliders (3)</h5>
+                <p>American wagyu, caramelized onion, aged cheddar, brioche</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$26</span>
+                <button class="btn-add-cart" data-id="sliders" data-name="Wagyu Sliders" data-price="26" data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEAKS -->
+      <div class="menu-category mt-5" data-category="steaks" data-aos="fade-up">
+        <h3><i class="bi bi-fire me-2"></i>Signature Steaks</h3>
+        <p class="text-muted mb-4">All steaks are USDA Prime, dry-aged minimum 28 days, and finished over oak wood. Served with your choice of sauce.</p>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="menu-card">
+              <div class="card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1600891964092-4316c5253fd3?auto=format&fit=crop&w=600&q=85" alt="Dry-Aged Ribeye">
+                <span class="badge-custom">Signature</span>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Dry-Aged Ribeye 16oz</h5>
+                <p class="card-text">Rich marbling, intense beefy flavor. Bone marrow butter.</p>
+                <span class="pairing-tag"><i class="bi bi-cup"></i> Pairs with Cabernet</span>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="price">$68</span>
+                  <button class="btn-add-cart" data-id="ribeye" data-name="Dry-Aged Ribeye 16oz" data-price="68" data-image="https://images.unsplash.com/photo-1600891964092-4316c5253fd3?auto=format&fit=crop&w=200&q=85">
+                    <i class="bi bi-plus-lg"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="menu-card">
+              <div class="card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=85" alt="Filet Mignon">
+                <span class="badge-custom">Popular</span>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Filet Mignon 8oz</h5>
+                <p class="card-text">Center-cut tenderloin. Cognac peppercorn or béarnaise.</p>
+                <span class="pairing-tag"><i class="bi bi-cup"></i> Pairs with Pinot Noir</span>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="price">$58</span>
+                  <button class="btn-add-cart" data-id="filet" data-name="Filet Mignon 8oz" data-price="58" data-image="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=200&q=85">
+                    <i class="bi bi-plus-lg"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="menu-card">
+              <div class="card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=600&q=85" alt="Tomahawk">
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Tomahawk 40oz</h5>
+                <p class="card-text">Impressive bone-in ribeye for two. Chimichurri & sides.</p>
+                <span class="pairing-tag"><i class="bi bi-cup"></i> Pairs with Malbec</span>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="price">$125</span>
+                  <button class="btn-add-cart" data-id="tomahawk" data-name="Tomahawk 40oz" data-price="125" data-image="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=200&q=85">
+                    <i class="bi bi-plus-lg"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="menu-card">
+              <div class="card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=85" alt="NY Strip">
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">New York Strip 14oz</h5>
+                <p class="card-text">Classic strip with bold flavor and firm texture.</p>
+                <span class="pairing-tag"><i class="bi bi-cup"></i> Pairs with Syrah</span>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="price">$54</span>
+                  <button class="btn-add-cart" data-id="strip" data-name="NY Strip 14oz" data-price="54" data-image="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=200&q=85">
+                    <i class="bi bi-plus-lg"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="menu-card">
+              <div class="card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=600&q=85" alt="Porterhouse">
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Porterhouse 24oz</h5>
+                <p class="card-text">The best of both worlds — strip + filet on one bone.</p>
+                <span class="pairing-tag"><i class="bi bi-cup"></i> Pairs with Bordeaux</span>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="price">$89</span>
+                  <button class="btn-add-cart" data-id="porterhouse" data-name="Porterhouse 24oz" data-price="89" data-image="https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=200&q=85">
+                    <i class="bi bi-plus-lg"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="menu-card">
+              <div class="card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=85" alt="Wagyu">
+                <span class="badge-custom">Premium</span>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">A5 Wagyu 6oz</h5>
+                <p class="card-text">Japanese A5, melt-in-your-mouth marbling. Limited.</p>
+                <span class="pairing-tag"><i class="bi bi-cup"></i> Pairs with Sake / Pinot</span>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <span class="price">$145</span>
+                  <button class="btn-add-cart" data-id="wagyu" data-name="A5 Wagyu 6oz" data-price="145" data-image="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=200&q=85">
+                    <i class="bi bi-plus-lg"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDES -->
+      <div class="menu-category mt-5" data-category="sides" data-aos="fade-up">
+        <h3><i class="bi bi-dish me-2"></i>Sides</h3>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Truffle Mac & Cheese</h5>
+                <p>Aged cheddar, gruyère, black truffle</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$16</span>
+                <button class="btn-add-cart" data-id="mac" data-name="Truffle Mac & Cheese" data-price="16" data-image="https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Creamed Spinach</h5>
+                <p>Classic, with nutmeg & parmesan</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$12</span>
+                <button class="btn-add-cart" data-id="spinach" data-name="Creamed Spinach" data-price="12" data-image="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Loaded Baked Potato</h5>
+                <p>Sour cream, chives, bacon, cheddar</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$11</span>
+                <button class="btn-add-cart" data-id="potato" data-name="Loaded Baked Potato" data-price="11" data-image="https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Grilled Asparagus</h5>
+                <p>Lemon zest, sea salt, olive oil</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$14</span>
+                <button class="btn-add-cart" data-id="asparagus" data-name="Grilled Asparagus" data-price="14" data-image="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Brussels Sprouts</h5>
+                <p>Crispy, bacon lardons, balsamic glaze</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$13</span>
+                <button class="btn-add-cart" data-id="brussels" data-name="Brussels Sprouts" data-price="13" data-image="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Garlic Fries</h5>
+                <p>Hand-cut, roasted garlic aioli</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$10</span>
+                <button class="btn-add-cart" data-id="fries" data-name="Garlic Fries" data-price="10" data-image="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-category mt-5" data-category="desserts" data-aos="fade-up">
+        <h3><i class="bi bi-cake2 me-2"></i>Desserts</h3>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Dark Chocolate Lava Cake</h5>
+                <p>Warm center, vanilla bean ice cream</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$14</span>
+                <button class="btn-add-cart" data-id="lava" data-name="Chocolate Lava Cake" data-price="14" data-image="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>New York Cheesecake</h5>
+                <p>Classic, berry compote</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$12</span>
+                <button class="btn-add-cart" data-id="cheesecake" data-name="NY Cheesecake" data-price="12" data-image="https://images.unsplash.com/photo-1524351199678-941a58a3df50?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Crème Brûlée</h5>
+                <p>Madagascar vanilla, caramelized sugar</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$13</span>
+                <button class="btn-add-cart" data-id="brulee" data-name="Crème Brûlée" data-price="13" data-image="https://images.unsplash.com/photo-1488477185941-9042ed4e2e82?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Bourbon Pecan Pie</h5>
+                <p>Warm, whipped cream, caramel drizzle</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$13</span>
+                <button class="btn-add-cart" data-id="pie" data-name="Bourbon Pecan Pie" data-price="13" data-image="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-category mt-5" data-category="drinks" data-aos="fade-up">
+        <h3><i class="bi bi-cup-straw me-2"></i>Drinks & Wine</h3>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>House Old Fashioned</h5>
+                <p>Bourbon, demerara, bitters, orange</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$16</span>
+                <button class="btn-add-cart" data-id="oldfashioned" data-name="House Old Fashioned" data-price="16" data-image="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Ember Martini</h5>
+                <p>Smoked gin, dry vermouth, olive</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$18</span>
+                <button class="btn-add-cart" data-id="martini" data-name="Ember Martini" data-price="18" data-image="https://images.unsplash.com/photo-1514362545857-3bc165047c90?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Cabernet Sauvignon (Glass)</h5>
+                <p>Napa Valley, bold & structured</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$18</span>
+                <button class="btn-add-cart" data-id="cabernet" data-name="Cabernet Sauvignon Glass" data-price="18" data-image="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="menu-item-row">
+              <div class="menu-item-info">
+                <h5>Craft Beer Selection</h5>
+                <p>Local IPA or Stout — ask server</p>
+              </div>
+              <div class="d-flex align-items-center">
+                <span class="menu-item-price">$9</span>
+                <button class="btn-add-cart" data-id="beer" data-name="Craft Beer" data-price="9" data-image="https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5>Ember & Oak</h5>
+          <p>Premium dry-aged steaks, oak-wood grilling, and warm hospitality since 2012.</p>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Explore</h5>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About Us</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="reservations.html">Reservations</a>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Hours</h5>
+          <table class="hours-table text-white-50">
+            <tr><td>Mon – Thu</td><td>5:00 PM – 10:00 PM</td></tr>
+            <tr><td>Fri – Sat</td><td>5:00 PM – 11:00 PM</td></tr>
+            <tr><td>Sunday</td><td>4:00 PM – 9:00 PM</td></tr>
+          </table>
+        </div>
+        <div class="col-lg-3">
+          <h5>Contact</h5>
+          <p class="mb-1">123 Oak Street, Downtown</p>
+          <p class="mb-1">(555) 123-4567</p>
+          <p>hello@emberandoak.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">© 2026 Ember & Oak Steakhouse. All rights reserved. · Sample Website We Create</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>Your Cart</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="flex-grow-1"></div>
+      <div id="cartFooter">
+        <div class="cart-total-box">
+          <div class="d-flex justify-content-between"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+          <div class="d-flex justify-content-between"><span>Tax (8%)</span><span id="cartTax">$0.00</span></div>
+          <div class="d-flex justify-content-between grand-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        </div>
+        <div class="d-grid gap-2 mt-3">
+          <a href="checkout.html" class="btn btn-primary-custom">Proceed to Checkout</a>
+          <button class="btn btn-outline-secondary btn-sm" id="clearCart">Clear Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+  <button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

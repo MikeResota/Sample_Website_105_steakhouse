@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Oak Steakhouse | Premium Dry-Aged Steaks</title>
+  <meta name="description" content="Experience the finest dry-aged steaks, exceptional wines, and warm hospitality at Ember & Oak Steakhouse.">
+  
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div id="page-loader">
+    <div class="loader-logo">Ember & Oak</div>
+  </div>
+
+  <!-- Sample Website Badge -->
+  <div class="sample-badge">
+    Sample Website 105
+  </div>
+
+  <!-- Offer Banner -->
+  <div class="offer-banner">
+    <i class="bi bi-fire me-1"></i> Special: Enjoy 15% off your first dry-aged ribeye this week! 
+    <a href="menu.html">View Menu</a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Ember <span>&</span> Oak</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservations.html">Reservations</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+              <i class="bi bi-bag"></i> Cart
+              <span class="cart-count">0</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">Est. 2012 · Dry-Aged Excellence</div>
+      <h1>Where Fire Meets <span>Flavor</span></h1>
+      <p>Hand-selected prime cuts, expertly dry-aged and grilled over oak wood. An unforgettable steakhouse experience awaits.</p>
+      <div class="hero-btns">
+        <a href="menu.html" class="btn btn-primary-custom">Explore Menu</a>
+        <a href="reservations.html" class="btn btn-outline-custom">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="bi bi-chevron-double-down"></i>
+    </div>
+  </section>
+
+  <!-- Featured Steaks -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <div class="subtitle">Our Signature Cuts</div>
+        <h2>Featured Steaks</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="row g-4">
+        <!-- Item 1 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1600891964092-4316c5253fd3?auto=format&fit=crop&w=600&q=85" alt="Ribeye Steak">
+              <span class="badge-custom">Chef's Choice</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Dry-Aged Ribeye</h5>
+              <p class="card-text">28-day dry-aged, 16oz prime ribeye with bone marrow butter.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">$68</span>
+                <button class="btn-add-cart" data-id="ribeye" data-name="Dry-Aged Ribeye" data-price="68" data-image="https://images.unsplash.com/photo-1600891964092-4316c5253fd3?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i> Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="menu-card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=85" alt="Filet Mignon">
+              <span class="badge-custom">Most Popular</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Filet Mignon</h5>
+              <p class="card-text">8oz center-cut tenderloin, cognac peppercorn sauce.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">$58</span>
+                <button class="btn-add-cart" data-id="filet" data-name="Filet Mignon" data-price="58" data-image="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i> Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="menu-card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=600&q=85" alt="Tomahawk">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Tomahawk Steak</h5>
+              <p class="card-text">40oz bone-in ribeye, perfect for sharing. Served with chimichurri.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">$125</span>
+                <button class="btn-add-cart" data-id="tomahawk" data-name="Tomahawk Steak" data-price="125" data-image="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i> Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="menu-card">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=85" alt="NY Strip">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">NY Strip</h5>
+              <p class="card-text">14oz USDA Prime strip, bold flavor, oak-grilled crust.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">$54</span>
+                <button class="btn-add-cart" data-id="strip" data-name="NY Strip" data-price="54" data-image="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=200&q=85">
+                  <i class="bi bi-plus-lg"></i> Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5" data-aos="fade-up">
+        <a href="menu.html" class="btn btn-outline-custom" style="color: var(--primary); border-color: var(--primary);">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="section about-preview">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="img-wrap">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=85" alt="Restaurant Interior">
+          </div>
+        </div>
+        <div class="col-lg-6 content" data-aos="fade-left">
+          <div class="subtitle" style="color: var(--accent);">Our Story</div>
+          <h2>Crafted with Passion, Served with Pride</h2>
+          <p>Founded in 2012 by Chef Marcus Hale, Ember & Oak was born from a simple belief: the best steak deserves the best treatment. We dry-age our prime cuts for a minimum of 28 days in our custom aging room, then finish them over fragrant oak wood fires.</p>
+          <p>Every plate tells a story of careful sourcing, patient aging, and masterful grilling. Join us for an evening of exceptional cuisine and warm hospitality.</p>
+          <div class="stats-row">
+            <div class="stat-item">
+              <h3>28+</h3>
+              <p>Days Dry-Aged</p>
+            </div>
+            <div class="stat-item">
+              <h3>12</h3>
+              <p>Years of Excellence</p>
+            </div>
+            <div class="stat-item">
+              <h3>4.9★</h3>
+              <p>Guest Rating</p>
+            </div>
+          </div>
+          <a href="about.html" class="btn btn-outline-custom mt-4">Learn More About Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <div class="subtitle">The Ember & Oak Difference</div>
+        <h2>Why Guests Choose Us</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="row g-4 text-center">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-info-card">
+            <div class="icon"><i class="bi bi-fire"></i></div>
+            <h5>Oak-Wood Grilled</h5>
+            <p class="text-muted">Every steak is finished over real oak wood for that signature smoky depth you can't get from gas.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="contact-info-card">
+            <div class="icon"><i class="bi bi-hourglass-split"></i></div>
+            <h5>28-Day Dry Aging</h5>
+            <p class="text-muted">Our climate-controlled aging room concentrates flavor and creates unmatched tenderness.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="contact-info-card">
+            <div class="icon"><i class="bi bi-cup-straw"></i></div>
+            <h5>Curated Wine List</h5>
+            <p class="text-muted">Over 200 carefully selected bottles with perfect pairings recommended by our sommelier.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" style="background: #f0ebe3;">
+    <div class="container">
+      <div class="section-title" data-aos="fade-up">
+        <div class="subtitle">Guest Experiences</div>
+        <h2>What Our Guests Say</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"The dry-aged ribeye was the best steak I've had in years. Perfectly crusted, incredibly tender, and the service was impeccable."</p>
+            <div class="author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James R.">
+              <div>
+                <h6>James R.</h6>
+                <small>Regular Guest</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Celebrated our anniversary here. The ambiance, the wine pairing, and the tomahawk steak made it unforgettable. Highly recommend!"</p>
+            <div class="author">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah M.">
+              <div>
+                <h6>Sarah M.</h6>
+                <small>Anniversary Dinner</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"As a chef myself, I'm picky. Ember & Oak nailed every detail — from the aging to the char. Will be back for the filet."</p>
+            <div class="author">
+              <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="David K.">
+              <div>
+                <h6>David K.</h6>
+                <small>Food Critic</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container" data-aos="zoom-in">
+      <h2 class="mb-3" style="font-size: 2.5rem;">Ready for an Unforgettable Evening?</h2>
+      <p class="mb-4 lead opacity-75">Reserve your table today and experience the art of dry-aged steak.</p>
+      <a href="reservations.html" class="btn btn-outline-custom me-2">Book a Table</a>
+      <a href="menu.html" class="btn btn-primary-custom">Order Online</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h5>Ember & Oak</h5>
+          <p>Premium dry-aged steaks, oak-wood grilling, and warm hospitality since 2012.</p>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-yelp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h5>Explore</h5>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About Us</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="reservations.html">Reservations</a>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h5>Hours</h5>
+          <table class="hours-table text-white-50">
+            <tr><td>Mon – Thu</td><td>5:00 PM – 10:00 PM</td></tr>
+            <tr><td>Fri – Sat</td><td>5:00 PM – 11:00 PM</td></tr>
+            <tr><td>Sunday</td><td>4:00 PM – 9:00 PM</td></tr>
+          </table>
+        </div>
+        <div class="col-lg-3">
+          <h5>Newsletter</h5>
+          <p class="small">Get exclusive offers & event invites.</p>
+          <form id="newsletterForm">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Your email" required>
+              <button class="btn btn-primary-custom" type="submit">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">© 2026 Ember & Oak Steakhouse. All rights reserved. · Sample Website We Create</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title"><i class="bi bi-bag me-2"></i>Your Cart</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="flex-grow-1"></div>
+      <div id="cartFooter">
+        <div class="cart-total-box">
+          <div class="d-flex justify-content-between"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+          <div class="d-flex justify-content-between"><span>Tax (8%)</span><span id="cartTax">$0.00</span></div>
+          <div class="d-flex justify-content-between grand-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        </div>
+        <div class="d-grid gap-2 mt-3">
+          <a href="checkout.html" class="btn btn-primary-custom">Proceed to Checkout</a>
+          <button class="btn btn-outline-secondary btn-sm" id="clearCart">Clear Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
